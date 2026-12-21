@@ -1,0 +1,53 @@
+p{
+	
+color: red;
+
+}
+body{
+	
+	background-color: blue;
+	
+}
+#topbar{
+	
+	min-height:300px;
+	width:100%;
+	background-color:white;
+	
+}
+#topbar p{
+	
+	font-size: 6vmin;
+	display: inline-block;
+	margin-top:6%;
+	margin-left:10%;
+	
+}
+#steve{
+	
+	float:left;
+	margin-left:2%;
+	margin-top: 5px;
+	max-width:95%;
+	max-height:95%;
+	
+}
+#mainsection{
+	
+	height: 60%;
+	width: 90%;
+	background-color: white;
+	border-radius: 25px;
+	margin-left: 5%;
+	margin-top: 1%;
+	
+}
+p{
+	
+	font-size: 4vmin;
+	display: block;
+	margin-left: 3%;
+	margin-right: 3%;
+	word-break: keep-all;
+	
+}
